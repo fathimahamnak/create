@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form method="post">
+    {%csrf_token%}
+    <label for="name">Name</label>
+    <input type="box" name="name"><br>
+    <label for="course">Course</label>
+    <input type="box" name="course"><br>
+    <label for="mark">Mark</label>
+    <input type="box" name="mark"><br>
+    <button type="submit">Submit</button>
+   </form>
+</body>
+</html>
